@@ -14,7 +14,7 @@ from aiogram.types import (
     Message,
 )
 
-TOKEN = os.getenv("ТОКЕН")
+TOKEN = os.getenv("BOT_TOKEN") or os.getenv("TOKEN") or os.getenv("TELEGRAM_BOT_TOKEN")
 ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", "").replace(" ", "").split(",") if x.isdigit()}
 START_BALANCE = 1000
 DAILY_BONUS = 500
